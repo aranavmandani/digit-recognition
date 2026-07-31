@@ -2,7 +2,7 @@ import streamlit as st
 import numpy as np
 from PIL import Image
 from tensorflow.keras.models import load_model
-
+import os
 
 # -----------------------------
 # Page configuration
@@ -21,8 +21,8 @@ st.set_page_config(
 
 @st.cache_resource
 def load_digit_model():
-    return load_model("/Users/MANDANI/Desktop/ARNAV/DL/digit-recognition/models/best_digit_model.keras")
-
+    model_path = os.path.join("models", "best_digit_model.keras")
+    return load_model(model_path)
 
 model = load_digit_model()
 
