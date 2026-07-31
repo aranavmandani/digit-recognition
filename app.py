@@ -21,7 +21,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_digit_model():
-    return load_model("digit-recognition/models/best_digit_model.keras")
+    return load_model("/Users/MANDANI/Desktop/ARNAV/DL/digit-recognition/models/best_digit_model.keras")
 
 
 model = load_digit_model()
