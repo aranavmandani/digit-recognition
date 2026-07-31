@@ -1,6 +1,6 @@
 streamlit
-tensorflow
-numpy
+tensorflow==2.17.1
+numpy<2
 pillow
 opencv-python-headless
 matplotlib
